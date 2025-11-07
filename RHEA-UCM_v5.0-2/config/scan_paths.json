@@ -1,0 +1,17 @@
+{
+  "default_path": "C:\\Users\\south\\Desktop",
+  "include_paths": [],
+  "exclude_paths": [],
+  "include_extensions": [
+    ".exe",
+    ".dll",
+    ".py",
+    ".docx",
+    ".doc",
+    ".txt"
+  ],
+  "exclude_extensions": [
+    ".log",
+    ".tmp"
+  ]
+}
