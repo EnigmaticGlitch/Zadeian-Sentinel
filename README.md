@@ -1,3 +1,16 @@
+<p align="center">
+  <img src="https://github.com/EnigmaticGlitch/Zadeian-Sentinel/blob/main/Zadiean%20Labs/ZadeianLabs.png" width="100%">
+</p>
+
+<h3 align="center">
+  <b>Zadeian Labs</b><br>
+  <sub>Sovereign Order of Enigmatic Republics</sub>
+</h3>
+
+<p align="center">
+⚕🄴🄽🄸🄶🄼🄰🅃🄸🄲🄶🄻🄸🅃🄲🄷 ♏
+</p>
+
 # Zadeian-Sentinel
 Polyphasic Adaptive Bio-Cybernetic Defensive Architecture
 
