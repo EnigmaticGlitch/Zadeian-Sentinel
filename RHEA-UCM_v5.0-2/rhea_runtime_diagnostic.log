@@ -12,7 +12,7 @@
 2025-10-15 14:49:01,936 | INFO | [92m✓ rhea_ucm.utils.core.entropy_analysis available[0m
 2025-10-15 14:49:01,977 | INFO | [92m✓ rhea_ucm.utils.symbolic_memory_cache available[0m
 2025-10-15 14:49:02,026 | INFO | [92m✓ rhea_ucm.utils.core.quantum_memory_fabric available[0m
-2025-10-15 14:49:02,030 | INFO | [🔍] (DEBUG) QuantumMemoryFabric loaded from: C:\Users\south\Documents\Theories\RHEA-UCM_v5.0-2\rhea_ucm\utils\core\quantum_memory_fabric.py
+2025-10-15 14:49:02,030 | INFO | [🔍] (DEBUG) QuantumMemoryFabric loaded from: [REDACTED_LOCAL_PATH]
 2025-10-15 14:49:02,031 | INFO | [92m✓ rhea_ucm.utils.adaptive_behavior_engine available[0m
 2025-10-15 14:49:02,031 | INFO | Verifying GPU availability via Torch...
 2025-10-15 14:49:02,031 | WARNING | [93m⚠ CUDA-capable GPU not available[0m
